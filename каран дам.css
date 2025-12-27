@@ -1,0 +1,62 @@
+body {
+	background: #f5f5f5;
+	color: #000000
+	font-family: candra, arial;
+	font-size: 16px;
+	width: 99%;
+}
+
+#up {
+	background: #99cc99;
+	height: 100px;
+	width: 100%;
+}
+
+#button {
+	background: #white;
+	padding: 10px;
+	width: 99%;
+}
+.buttons {
+	float: left;
+	width: 33.33%;
+	text-align: center;
+	padding: 15px 0;
+	background: #4caf50;
+	color: white;
+	text-decoration: none;
+	font-weight: bold;
+}
+.buttons:hover {
+	background: #3e8e41;
+}
+#navigation {
+	background: #ffcccc;
+	float: left;
+	width: 30%;
+	height: 400px;
+	text-align: center;
+}
+#navigation img {
+	height: 300px;
+	width: 80%;
+	display: block;
+	margin: 0 auto;
+}
+#glav {
+	background: #ccccff;
+	float: right;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	width: 68%;
+	height: 400px;
+}
+
+#xz {clear:both;}
+
+#podval {
+	background: #99cccc;
+	height: 80px;
+	width: 100%;
+}
